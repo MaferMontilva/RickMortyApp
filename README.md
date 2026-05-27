@@ -1,50 +1,51 @@
-# Welcome to your Expo app 👋
+# RickMortyApp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil desarrollada con React Native, Expo y TypeScript.  
+El proyecto integra autenticación con Firebase, consumo de la API pública de Rick and Morty mediante Axios, navegación entre pantallas, búsqueda de personajes y visualización de imágenes.
 
-## Get started
+## Integrantes
 
-1. Install dependencies
+- María Fernanda
+- Mario
 
-   ```bash
-   npm install
-   ```
+## Objetivo del proyecto
 
-2. Start the app
+Desarrollar una aplicación móvil que permita al usuario registrarse, iniciar sesión, explorar personajes de Rick and Morty, buscar personajes por nombre y visualizar el detalle completo de cada personaje.
 
-   ```bash
-   npx expo start
-   ```
+## Tecnologías utilizadas
 
-In the output, you'll find options to open the app in a
+- React Native
+- Expo
+- TypeScript
+- Firebase Authentication
+- AsyncStorage
+- Axios
+- React Navigation
+- Rick and Morty API
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Funcionalidades principales
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Registro de usuario con correo y contraseña.
+- Inicio de sesión con Firebase Authentication.
+- Cierre de sesión.
+- Persistencia de sesión con AsyncStorage.
+- Consumo de API pública usando Axios.
+- Instancia centralizada de Axios con baseURL, timeout e interceptores.
+- Listado de personajes.
+- Búsqueda de personajes por nombre.
+- Visualización de imágenes en la lista.
+- Pantalla de detalle con imagen grande e información del personaje.
 
-## Get a fresh project
+## API utilizada
 
-When you're ready, run:
+Rick and Morty API:
 
-```bash
-npm run reset-project
+https://rickandmortyapi.com/api
+
+Endpoints principales utilizados:
+
+```txt
+GET https://rickandmortyapi.com/api/character
+GET https://rickandmortyapi.com/api/character/?name=rick
+GET https://rickandmortyapi.com/api/character/1
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
